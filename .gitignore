@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+
+*.db
+*.sqlite
+*.sqlite3
+dht11_data.db
+
+
+venv/
+.env
+.vscode/
+.idea/
